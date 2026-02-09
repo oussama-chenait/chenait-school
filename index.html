@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرسة شنيت - Chenait School</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;600;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="card.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h1>مدرسة شنايت</h1>
+            </div>
+
+            <nav class="main-nav">
+                <a href="#dashboard" class="nav-item active" data-page="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>لوحة التحكم</span>
+                </a>
+                <a href="#students" class="nav-item" data-page="students">
+                    <i class="fa-solid fa-users"></i>
+                    <span>الطلاب</span>
+                </a>
+                <a href="#teachers" class="nav-item" data-page="teachers">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <span>الأساتذة</span>
+                </a>
+                <a href="#classes" class="nav-item" data-page="classes">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span>الحصص (الأفواج)</span>
+                </a>
+                <a href="#finance" class="nav-item" data-page="finance">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    <span>المالية</span>
+                </a>
+                <a href="#attendance" class="nav-item" data-page="attendance">
+                    <i class="fa-solid fa-clipboard-user"></i>
+                    <span>الحضور</span>
+                </a>
+            </nav>
+
+            <div class="settings-nav">
+                <a href="#settings" class="nav-item" data-page="settings">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>الإعدادات</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" placeholder="بحث عن طالب، أستاذ...">
+                </div>
+
+                <div class="header-actions">
+                    <button class="action-btn notification-btn">
+                        <i class="fa-solid fa-bell"></i>
+                    </button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Admin&background=0D8ABC&color=fff" alt="Admin">
+                        <span>المدير</span>
+                    </div>
+                </div>
+            </header>
+
+            <div id="page-content" class="page-content">
+                <!-- Dynamic Content Loaded Here -->
+                <div class="dashboard-welcome">
+                    <h2>مرحباً بك في نظام مدرسة شنايت</h2>
+                    <p>نظرة عامة على إحصائيات المدرسة اليوم.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modal-container"></div>
+
+    <!-- Scripts -->
+    <!-- Using bundled script for file:// protocol support -->
+    <script src="bundle.js"></script>
+</body>
+
+</html>
